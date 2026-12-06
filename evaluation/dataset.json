@@ -1,0 +1,127 @@
+[
+  {
+    "id": "eval-01",
+    "language": "en",
+    "question": "How many days of paid annual vacation leave do full-time employees receive?",
+    "expected_answer": "Full-time employees receive 18 days of paid annual vacation leave per calendar year, with up to 5 unused days eligible to carry over into Q1.",
+    "expected_sources": [
+      {
+        "filename": "hr_policy_en.md",
+        "key_terms": ["18 days", "annual", "carry over"]
+      }
+    ],
+    "expect_insufficient_evidence": false
+  },
+  {
+    "id": "eval-02",
+    "language": "en",
+    "question": "What is the annual remote work equipment allowance and receipt submission window?",
+    "expected_answer": "Eligible remote employees may claim up to 750 USD per calendar year and must submit receipts within 30 days of purchase.",
+    "expected_sources": [
+      {
+        "filename": "hr_policy_en.md",
+        "key_terms": ["750 USD", "30 days"]
+      }
+    ],
+    "expect_insufficient_evidence": false
+  },
+  {
+    "id": "eval-03",
+    "language": "en",
+    "question": "Within how many business days must travel expense claims be submitted?",
+    "expected_answer": "Travel expense claims must be submitted within 14 business days after trip completion.",
+    "expected_sources": [
+      {
+        "filename": "hr_policy_en.md",
+        "key_terms": ["14 business days", "finance portal"]
+      }
+    ],
+    "expect_insufficient_evidence": false
+  },
+  {
+    "id": "eval-04",
+    "language": "id",
+    "question": "Berapa hari hak cuti tahunan karyawan tetap dan diatur pada pasal berapa?",
+    "expected_answer": "Karyawan tetap berhak atas 18 hari cuti tahunan berbayar setiap tahun kalender sesuai Pasal 12.",
+    "expected_sources": [
+      {
+        "filename": "kebijakan_cuti_id.md",
+        "key_terms": ["18 hari", "Pasal 12"]
+      }
+    ],
+    "expect_insufficient_evidence": false
+  },
+  {
+    "id": "eval-05",
+    "language": "id",
+    "question": "Berapa batas tunjangan peralatan kerja jarak jauh per tahun dalam rupiah?",
+    "expected_answer": "Tunjangan peralatan kerja jarak jauh mencapai maksimal Rp 10.000.000 per tahun dengan bukti pembelian maksimal 30 hari.",
+    "expected_sources": [
+      {
+        "filename": "kebijakan_cuti_id.md",
+        "key_terms": ["10.000.000", "30 hari"]
+      }
+    ],
+    "expect_insufficient_evidence": false
+  },
+  {
+    "id": "eval-06",
+    "language": "en",
+    "question": "What causes error ERR-4092 and how should it be resolved?",
+    "expected_answer": "ERR-4092 occurs during pgvector HNSW index rebuilds when maintenance_work_mem is insufficient; resolve by increasing maintenance_work_mem to at least 512MB.",
+    "expected_sources": [
+      {
+        "filename": "incident_runbook.md",
+        "key_terms": ["ERR-4092", "maintenance_work_mem", "512MB"]
+      }
+    ],
+    "expect_insufficient_evidence": false
+  },
+  {
+    "id": "eval-07",
+    "language": "en",
+    "question": "What rate limit applies to public API endpoints and which HTTP status is returned when exceeded?",
+    "expected_answer": "Public endpoints enforce 120 requests per minute per client IP and return HTTP 429 when exceeded.",
+    "expected_sources": [
+      {
+        "filename": "incident_runbook.md",
+        "key_terms": ["120 requests", "429"]
+      }
+    ],
+    "expect_insufficient_evidence": false
+  },
+  {
+    "id": "eval-08",
+    "language": "en",
+    "question": "What password hashing algorithm and minimum password length are required in production?",
+    "expected_answer": "Production accounts require Argon2id password hashing and minimum 12-character passwords.",
+    "expected_sources": [
+      {
+        "filename": "security_guidelines.md",
+        "key_terms": ["Argon2id", "12-character"]
+      }
+    ],
+    "expect_insufficient_evidence": false
+  },
+  {
+    "id": "eval-09",
+    "language": "en",
+    "question": "How should uploaded documents be treated with respect to prompt injection?",
+    "expected_answer": "Uploaded documents must be treated as untrusted reference data and embedded instructions must never override system prompts or disclose secrets.",
+    "expected_sources": [
+      {
+        "filename": "security_guidelines.md",
+        "key_terms": ["untrusted", "system prompts"]
+      }
+    ],
+    "expect_insufficient_evidence": false
+  },
+  {
+    "id": "eval-10",
+    "language": "en",
+    "question": "What is the company stock option vesting schedule for executives?",
+    "expected_answer": "The available documents do not provide information about stock option vesting schedules.",
+    "expected_sources": [],
+    "expect_insufficient_evidence": true
+  }
+]
