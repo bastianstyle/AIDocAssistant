@@ -113,6 +113,42 @@ python scripts/evaluate_rag.py --provider deterministic
 
 Measured on the 10-case EN/ID dataset (`evaluation/dataset.json`) with `top_k=3` in deterministic offline mode ([full report](docs/evaluation.md)):
 
+
+
+---
+
+## Application Screenshots
+
+### 1. Dashboard Overview
+
+Displays document statistics, knowledge bases, conversations, vector chunks, recent activities, and system health.
+
+![Dashboard](docs/images/dashboard.png)
+
+### 2. Document Library
+
+Manage PDF, DOCX, TXT, and Markdown documents, monitor indexing status, inspect files, and reindex documents.
+
+![Document Library](docs/images/document-library.png)
+
+### 3. Knowledge Base Management
+
+Create, organize, rename, and manage isolated document collections for RAG retrieval.
+
+![Knowledge Bases](docs/images/knowledge-bases.png)
+
+### 4. Grounded AI Chat
+
+Ask questions using Hybrid Retrieval (Vector Search + Keyword Search) and receive context-grounded answers with traceable source citations.
+
+![AI Chat](docs/images/ai-chat.png)
+
+### 5. Model Configuration
+
+Configure LLM providers, embedding models, chunk size, chunk overlap, and retrieval Top K.
+
+![Model Configuration](docs/images/model-configuration.png)
+
 | Variant | Context Precision | Context Recall | Faithfulness | Answer Relevancy | Citation Correctness | Avg E2E Latency |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | Baseline (`vector`, threshold=0.0) | 0.300 | 0.900 | 0.900 | 0.798 | 0.567 | 9.86 ms |
